@@ -1,0 +1,340 @@
+
+/* Remove margens e espaçamentos padrão do navegador em todos os elementos */
+* {
+  margin: 0; /* Zera a margem de todos os elementos */
+  padding: 0; /* Zera o padding de todos os elementos */
+  box-sizing: border-box; /* Faz o padding e border serem incluídos no tamanho total do elemento */
+}
+
+/* Estilo do corpo da página */
+body {
+ width: 100%;
+min-height: 100vh;
+  font-family: 'Arial', sans-serif; /* Define a fonte padrão como Arial */
+  background-color: #f4f4f4; /* Define cor de fundo cinza claro */
+  color: #333; /* Define a cor do texto como cinza escuro */
+}
+
+/* Estilo da seção de fundo/banner principal */
+.fundo {
+  width: 100%; /* Ocupa toda a largura da página */
+  height: 90vh; /* Altura de 90% da viewport (janela do navegador) */
+  background-image: url('./assets/Sushi-Fundo1.jpg'); /* Imagem de fundo */
+  background-size: cover; /* A imagem cobre toda a área sem distorcer */
+  background-position: center; /* Centraliza a imagem de fundo */
+  background-repeat: no-repeat; /* Evita que a imagem se repita */
+  background-attachment: fixed;
+}
+
+
+
+/* Estilo do título dentro da seção de fundo */
+.fundo h2 {
+  color: #ffffff; /* Cor dos links: branco */
+  position: absolute; /* Posiciona o título de forma absoluta dentro da seção de fundo */
+  top: 30%; /* Centraliza verticalmente */
+  left: 50%; /* Centraliza horizontalmente */
+  transform: translate(-50%, -50%); /* Ajusta a posição para centralizar perfeitamente */
+}
+
+.btn-fundo {
+  color: #2e2323; /* Cor dos links: branco */
+  position: absolute; /* Posiciona o título de forma absoluta dentro da seção de fundo */
+  top: 50%; /* Centraliza verticalmente */
+  left: 53%; /* Centraliza horizontalmente */
+  transform: translate(-20%, -50%); /* Ajusta a posição para centralizar perfeitamente */
+}
+.btn-fundo2 {
+  color: #2e2323; /* Cor dos links: branco */
+  position: absolute; /* Posiciona o título de forma absoluta dentro da seção de fundo */
+  top: 50%; /* Centraliza verticalmente */
+  left: 47%; /* Centraliza horizontalmente */
+  transform: translate(-80%, -50%); /* Ajusta a posição para centralizar perfeitamente */
+}
+
+.p-fundo {
+  color: #ffffff; /* Cor dos links: branco */
+  position: absolute; /* Posiciona o título de forma absoluta dentro da seção de fundo */
+  top: 40%; /* Centraliza verticalmente */
+  left: 50%; /* Centraliza horizontalmente */
+  transform: translate(-50%, -50%); /* Ajusta a posição para centralizar perfeitamente */
+}
+
+/* Imagem dentro do container */
+.container-sobre img {
+  width: 400px;
+  border-radius: 10px; /* cantos arredondados na imagem */
+  flex-shrink: 0; /* impede que a imagem encolha */
+}
+
+/* Container principal - tudo em um bloco só */
+.container-sobre {
+  display: flex; /* itens lado a lado */
+  align-items: center; /* alinha verticalmente imagem e texto */
+  gap: 50px; /* espaço entre imagem e texto */
+  max-width: 900px; /* largura máxima */
+  margin: auto; /* centraliza na página */
+  margin-bottom: 25px; /* espaço abaixo do card */
+  padding: 30px 20px; /* espaço interno */
+  background: #ffffff; /* fundo escuro */
+  border-radius: 15px; /* bordas arredondadas */
+}
+
+/* Parágrafo dentro do container */
+.container-sobre p {
+  line-height: 1.6;        /* espaçamento entre linhas */
+  text-align: left;        /* alinha o texto à esquerda */
+  margin-bottom: 16px;     /* espaço entre os parágrafos */
+  color: #000000;          /* cor do texto — mudei para branco pois o fundo é escuro */
+  font-family: 'Lora', serif; /* fonte elegante */
+  font-style: italic;      /* itálico */
+  font-size: 0.9em;        /* tamanho levemente menor */
+  flex-direction: column; /* um parágrafo abaixo do outro */
+}
+/* Título h2 global */
+h2 {
+  font-size: 2em; /* tamanho da fonte */
+  color: #000000; /* cor do texto */
+  text-align: center; /* centraliza o título */
+  
+  margin-top: 30px; /* espaço acima do título */
+}
+
+.texto-sobre .title{
+   font-style: italic;
+  font-size: 1.1em;
+  border-bottom: 1px solid #000000; /* linha abaixo do título */
+  padding-bottom: 2px; /* espaço mínimo entre o texto e a linha */
+  margin-bottom: 16px; /* espaço entre a linha e os parágrafos abaixo */
+  display: flex; /* garante que a linha ocupe toda a largura */
+  margin-top: -20px;
+}
+
+/* Container que envolve o título e o carrossel */
+.container-Cardap {
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centraliza o conteúdo horizontalmente */
+  justify-content: center;
+  background-color: #000000; /* Um fundo leve para destacar os cards */
+  min-height: 100vh; /* Faz a seção ocupar a tela toda se quiser */
+}
+
+/* Estilização do Título Cardápio */
+.container-Cardap h1 {
+  font-family: 'Arial', sans-serif; /* Ou a fonte do seu projeto */
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 40px; /* Espaço entre o título e o carrossel */
+  position: relative;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Detalhe visual: linha embaixo do título (opcional) */
+.container-Cardap h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #fc0a0a; /* Cor de destaque (ex: vermelho tomate) */
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+.btn-fundo {
+  width: 170px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  color: #E8F5E9;
+  background: transparent ;
+  border: 1px solid #0319e2de;
+  transition: transform 0.3s, background 0.3s;
+  
+}
+.btn-fundo:hover {
+  background: #0319e2de;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.btn-fundo2 {
+  width: 200px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  color: white;
+  background: #ff6a00;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.btn-fundo2:hover {
+  background: #e05a00;
+  cursor: pointer;
+  
+}
+.reveal {
+  opacity: 0;
+  transform:  translateY(20px);
+}
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.final {
+  margin-top: 40px;
+  background-color: #000000; /* Cor de fundo do rodapé */
+  color: #fff; /* Cor do texto do rodapé */
+  text-align: center; /* Centraliza o texto */
+  padding: 20px; /* Espaçamento interno do rodapé */
+}
+/* 
+   CONTAINER PRINCIPAL
+   Fundo escuro que envolve toda a seção de promoções
+*/
+.container-promocoes {
+  background-color: #121212; /* fundo quase preto */
+  padding: 40px 20px;        /* espaço interno: 40px em cima/baixo, 20px nas laterais */
+  color: white;              /* cor padrão do texto da seção */
+}
+
+.container-promocoes h1 {
+  text-align: center;   /* título centralizado */
+  margin-bottom: 30px;  /* espaço abaixo do título antes do grid */
+  font-family: serif;
+}
+
+/*
+   GRID DE PROMOÇÕES
+   Distribui os cards automaticamente em colunas
+*/
+.promocoes {
+  display: grid;
+
+  /* auto-fit: cria quantas colunas couberem
+     minmax(300px, 1fr): cada coluna tem no mínimo 300px,
+     e divide o espaço restante igualmente entre elas */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+  gap: 20px;          /* espaço entre os cards */
+  max-width: 1200px;  /* largura máxima do grid */
+  margin: 0 auto;     /* centraliza o grid na página */
+}
+
+/* 
+   CARD BASE
+   Estilos compartilhados entre todos os cards
+*/
+.promocao-card,
+.promocao-card1 {
+  border-radius: 12px;         /* cantos arredondados */
+  position: relative;          /* necessário para o overlay ::before funcionar */
+  overflow: hidden;            /* garante que a imagem não vaze fora do border-radius */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;   /* empurra o texto para o rodapé do card */
+  padding: 24px;               /* espaço interno entre o texto e as bordas */
+  cursor: pointer;
+  background-size: 100%;       /* imagem começa no tamanho normal (sem zoom) */
+  background-position: center; /* centraliza a imagem */
+  background-repeat: no-repeat;
+
+  /* transições suaves no hover:
+     transform = movimento de subida
+     background-size = efeito de zoom na imagem */
+  transition: transform 0.3s ease, background-size 0.4s ease;
+}
+
+/* altura dos cards menores */
+.promocao-card  { height: 300px; }
+
+/* card destaque: mais alto e ocupa todas as colunas do grid */
+.promocao-card1 {
+  height: 350px;
+  grid-column: 1 / -1; /* começa na coluna 1 e vai até a última (-1) */
+}
+
+/* 
+   HOVER DOS CARDS
+   Sobe o card e aplica zoom suave na imagem
+*/
+.promocao-card:hover,
+.promocao-card1:hover {
+  transform: translateY(-5px); /* sobe 5px */
+  background-size: 110%;       /* zoom de 100% → 110% (suave por causa da transition) */
+}
+
+/* 
+   OVERLAY ESCURO (::before)
+   Camada escura sobre a imagem para o texto ficar legível.
+   Usando ::before em vez de filter: brightness()
+   porque o filter escurecia o texto também — aqui só a imagem escurece
+ */
+.promocao-card::before,
+.promocao-card1::before {
+  content: '';           /* obrigatório para pseudo-elementos aparecerem */
+  position: absolute;    /* cobre exatamente a área do card */
+  inset: 0;              /* equivale a top/right/bottom/left: 0 */
+  border-radius: 12px;   /* segue o arredondamento do card */
+
+  /* gradiente de preto opaco embaixo → transparente em cima
+     assim a imagem aparece no topo e o texto fica legível no rodapé */
+  background: linear-gradient(to top, rgba(0,0,0,0.80) 40%, transparent);
+
+  transition: opacity 0.3s ease; /* suaviza a mudança de opacidade no hover */
+}
+
+/* no hover, o overlay fica um pouco mais transparente
+   dando sensação de "iluminar" a imagem */
+.promocao-card:hover::before,
+.promocao-card1:hover::before {
+  opacity: 0.7;
+}
+
+/*
+   TEXTO DOS CARDS
+   z-index: 1 garante que o texto fique ACIMA do overlay ::before
+   sem isso o texto ficaria atrás da camada escura e sumia
+*/
+.promocao-card h2,
+.promocao-card1 h2,
+.promocao-card p,
+.promocao-card1 p {
+  position: relative; /* necessário para z-index funcionar */
+  z-index: 1;         /* fica acima do overlay (que não tem z-index definido = 0) */
+  margin: 0;
+}
+
+.promocao-card h2,
+.promocao-card1 h2 {
+  font-size: 1.4rem;
+  color: #fff;
+  margin-bottom: 8px; /* espaço entre título e parágrafo */
+}
+
+.promocao-card p,
+.promocao-card1 p {
+  font-size: 0.9rem;
+  color: #ccc;        /* cinza claro para diferenciar do título */
+  line-height: 1.5;
+  max-width: 500px;   /* evita linhas muito longas no card destaque */
+}
+
+/*
+   IMAGENS DE FUNDO — uma por card
+   Cada classe define a imagem do seu respectivo card
+ */
+
+/* card destaque */
+.promocao-card1 {
+  background-image: url('./assets/Card-Cardapio1.jpg');
+}
+
+/* cards menores — troque os caminhos pelos seus arquivos */
+.card2 { background-image: url('src/assets/gunkan de tartar de salmão.jpeg'); }
+.card3 { background-image: url('assets/temaki.jpg'); }
+.card4 { background-image: url('assets/uramaki califórnia.jpeg'); }
+

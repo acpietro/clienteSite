@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap');
+
+.menu-section {
+  background: #0f0f0f;
+  padding: 48px 40px 56px;
+  border-radius: 16px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.menu-label {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #c8965a;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.menu-title {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-weight: 700;
+  color: #f0ece3;
+  margin: 0 0 36px;
+}
+
+.carousel-wrapper {
+  position: relative;
+}
+
+.nav-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.nav-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: transparent;
+  color: #f0ece3;
+  cursor: pointer;
+}
+
+.cards-viewport {
+  overflow: hidden;
+  border-radius: 12px;
+  position: relative;
+}
+
+.cards-track {
+  display: flex;
+  gap: 16px;
+  transition: transform 0.45s ease;
+}
+
+.menu-card {
+  min-width: 220px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.card-placeholder {
+  width: 100%;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+}
+
+.sushi { background: linear-gradient(135deg,#1a1008,#2d1e0a); }
+.temaki { background: linear-gradient(135deg,#1a0a08,#2d1208); }
+.sashimi { background: linear-gradient(135deg,#0a1014,#0d1a24); }
+.yakisoba { background: linear-gradient(135deg,#120e08,#201808); }
+.sunomono { background: linear-gradient(135deg,#0a1208,#101e0a); }
+.bento { background: linear-gradient(135deg,#0e0810,#180c1a); }
+
+.card-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.85) 35%, transparent 65%);
+}
+
+.card-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(200, 150, 90, 0.08);
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.menu-card:hover .card-overlay {
+  opacity: 1;
+}
+
+.card-body {
+  position: absolute;
+  bottom: 0;
+  padding: 20px 16px;
+}
+
+.card-title {
+  color: #f0ece3;
+}
+
+.card-desc {
+  font-size: 12px;
+  color: rgba(240,236,227,0.6);
+}
+
+.fade-right {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 80px;
+  background: linear-gradient(to right, transparent, #0f0f0f);
+}
+.menu-card .card-placeholder  img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
